@@ -1,0 +1,1 @@
+This folder/file is for scripts, configs, all other code related stuff. DH

@@ -1,0 +1,1 @@
+This folder/file is for logs. DH

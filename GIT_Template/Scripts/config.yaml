@@ -1,0 +1,13 @@
+# Use this for config file
+
+# ex.
+Logging:
+  PRODLoggingLevels: WARNING
+  SetupLoggingLevels: DEBUG
+Email:
+  sender: Sender Name <[A-Z][A-Z][A-Z0-9]*@EMAIL.COM*>
+  priority: #
+  recp: [A-Z][A-Z][A-Z0-9]*@EMAIL.COM
+  subject: [A-Z][A-Z][A-Z0-9]
+PROD_DBConnections:
+  DBConn: SDE FILE PATH
